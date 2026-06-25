@@ -1,7 +1,7 @@
 # Olá 👋, eu sou o Nícolas Novi
 
 <p align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&width=500&lines=Estudante+de+Ciência+e+Tecnologia+%F0%9F%9A%80;Desenvolvedor+Web+%26+Backend;Sempre+Aprendendo%2C+Sempre+Construindo+%F0%9F%92%A1" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&width=500&lines=Estudando+Ciência+e+Tecnologia+%F0%9F%9A%80;Web+%26+Desenvolvedor+Web+Backend;Sempre+Aprendendo%2C+Sempre+Construindo+%F0%9F%92%A1" alt="Typing SVG" />
 </p>
 
 
